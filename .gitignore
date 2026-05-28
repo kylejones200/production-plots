@@ -1,0 +1,54 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Generated charts (keep folder)
+output/*
+!output/.gitkeep
+
+# Local data directories (keep structure only)
+data/raw/**
+!data/raw/.gitkeep
+!data/raw/**/.gitkeep
+data/external/**
+!data/external/.gitkeep
+
+# Large / binary datasets (anywhere in repo)
+*.mdb
+*.accdb
+*.sqlite
+*.sqlite3
+*.db
+*.zip
+*.tar
+*.tar.gz
+*.gz
+*.7z
+*.parquet
+*.feather
+*.arrow
+*.ebc
+*.dsv
+
+# Spreadsheets and production exports (typically large)
+*.xls
+*.xlsx
+*.xlsm
+
+# CSV production files (often multi-GB)
+*.csv
+
+# Optional: block files over ~10MB if extension is unusual
+# (git does not support size-based ignore; use Git LFS if needed)

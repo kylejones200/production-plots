@@ -1,0 +1,34 @@
+# Copy to production_workflow.yaml and edit.
+
+workflow:
+  name: my_basin
+
+input:
+  path: data/external/production.csv
+  type: csv
+  chunk_rows: 250000
+  # sheet: 0   # excel only
+
+output:
+  dir: output/my_basin
+
+mapping:
+  layout: tabular
+  entity_id: API_WELLNO
+  entity_name: WellName
+  date: ReportDate
+  oil: Oil
+  gas: Gas
+  water: Wtr
+  days: Days
+
+filters:
+  entity_id: null
+  limit: 5
+  min_months: 2
+
+plots:
+  monthly_log: true
+  monthly_linear: true
+  cumulative_log: true
+  cumulative_linear: true

@@ -1,0 +1,26 @@
+# New Mexico legacy Octane Excel export (token rows: Well_, Year:, Jan, ...)
+
+workflow:
+  name: octane_nm
+
+input:
+  path: data/raw/nm/octane_production.xls
+  type: excel
+  sheet: 0
+
+output:
+  dir: output/octane_nm
+
+mapping:
+  layout: octane_tokens
+
+filters:
+  entity_id: null
+  limit: 5
+  min_months: 2
+
+plots:
+  monthly_log: true
+  monthly_linear: true
+  cumulative_log: true
+  cumulative_linear: true
